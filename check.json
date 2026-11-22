@@ -1,0 +1,11 @@
+{
+  "command": [
+    "dotnet",
+    "bin/Debug/net8.0/App.dll"
+  ],
+  "expected": {
+    "sheets_per_copy": 6,
+    "run_sheets": 306,
+    "blank_slots_per_copy": 2
+  }
+}
