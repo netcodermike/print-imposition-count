@@ -20,3 +20,7 @@ Choose the number of logical pages on each printed side. The calculation include
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `run_blank_slots`
+
+Total unused page positions across printed copies, excluding setup stock. Top-level JSON field names must be unique.
